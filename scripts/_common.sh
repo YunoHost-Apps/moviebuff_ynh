@@ -175,7 +175,8 @@ _moviebuff_start() {
 # One TMDB call per title, for as long as the catalogue takes: in a unit of its own, not the upgrade
 _moviebuff_backfill_catalogue() {
     systemd-run --quiet --collect --unit="$app-backfill-catalogue" --uid="$app" --gid="$app" \
-        --working-directory="$code_dir" "$install_dir/venv/bin/python" manage.py backfill_catalogue \
+        --working-directory="$code_dir" --setenv=PYTHONUNBUFFERED=1 \
+        "$install_dir/venv/bin/python" manage.py backfill_catalogue \
         || ynh_print_warn "backfill_catalogue could not start: run it again later"
 }
 
