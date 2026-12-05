@@ -12,6 +12,7 @@ source /usr/share/yunohost/helpers
 #=================================================
 ynh_script_progression "Removing system configurations related to $app..."
 
+systemctl stop "$app-backfill-catalogue.service" 2> /dev/null || true
 for service in $(_moviebuff_services); do
     if ynh_hide_warnings yunohost service status "$service" > /dev/null; then
         yunohost service remove "$service"
