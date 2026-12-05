@@ -62,6 +62,10 @@ ynh_script_progression "Starting $app's systemd services..."
 
 _moviebuff_start
 
+# Since 0.6.0, the titles members keep are read whole from TMDB. Resumable, idempotent;
+# progress in `journalctl -u $app-backfill-catalogue`
+_moviebuff_backfill_catalogue
+
 #=================================================
 # END OF SCRIPT
 #=================================================
