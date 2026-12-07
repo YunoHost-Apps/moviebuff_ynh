@@ -7,7 +7,7 @@ name = "MovieBuff"
 description.en = "Federated social network to log, rate and review films and TV series"
 description.fr = "Réseau social fédéré pour noter, critiquer et suivre films et séries"
 
-version = "0.6.0~ynh1"
+version = "0.6.1~ynh1"
 
 maintainers = ["retiolus"]
 
@@ -80,8 +80,8 @@ ram.runtime = "400M"
     [resources.sources.main]
     # The tag's archive, not a clone: MovieBuff reads its version from the
     # moviebuff/VERSION file Git fills in when it builds the archive
-    url = "https://codeberg.org/retiolus/moviebuff/archive/v0.6.0.tar.gz"
-    sha256 = "17e37ea6dbe630d3c6236f786887d7420cc908567450e2c291199189efe5b6ca"
+    url = "https://codeberg.org/retiolus/moviebuff/archive/v0.6.1.tar.gz"
+    sha256 = "316efe9b1cfe8a1f765b861fdc65a4256668ef42012cb643d75cd665f01de926"
     autoupdate.strategy = "latest_forgejo_tag"
 
     [resources.system_user]
