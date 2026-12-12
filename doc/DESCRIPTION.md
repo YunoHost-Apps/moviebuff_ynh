@@ -1,4 +1,4 @@
-MovieBuff is a federated social network for films and TV series, an alternative to Letterboxd built on ActivityPub.
+MovieBuff is a federated social network for films and TV series, an alternative to Letterboxd and Trakt built on ActivityPub.
 
 ### Features
 

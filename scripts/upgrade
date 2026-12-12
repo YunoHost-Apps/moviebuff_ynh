@@ -66,6 +66,11 @@ _moviebuff_start
 # progress in `journalctl -u $app-backfill-catalogue`
 _moviebuff_backfill_catalogue
 
+# Once, on 0.6.2: the doubtful rows of Letterboxd imports waiting for review are looked up again
+if ynh_app_upgrading_from_version_before 0.6.2~ynh1; then
+    _moviebuff_manage recheck_open_imports || ynh_print_warn "recheck_open_imports failed: run it again later"
+fi
+
 #=================================================
 # END OF SCRIPT
 #=================================================
